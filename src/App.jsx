@@ -1,3 +1,4 @@
+// ITCS333 A7 — React SPA — Nawaf Husain (202403489)
 import { useCallback, useEffect, useState } from 'react';
 import { fetchItems, createItem } from './api';
 import ItemList from './components/ItemList';
